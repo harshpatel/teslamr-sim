@@ -1,0 +1,27 @@
+[
+  {
+    "id": "brain_t1",
+    "title": "Brain T1 Spin Echo",
+    "targets": { "TR": 500, "TE": 15, "FlipAngle": 90 },
+    "weights": { "TR": 0.05, "TE": 0.2, "FlipAngle": 0.1 },
+    "difficulty": "Easy",
+    "bodyRegion": "Brain"
+  },
+  {
+    "id": "brain_t2",
+    "title": "Brain T2 Fast Spin Echo",
+    "targets": { "TR": 2500, "TE": 80, "FlipAngle": 90 },
+    "weights": { "TR": 0.03, "TE": 0.15, "FlipAngle": 0.05 },
+    "difficulty": "Medium",
+    "bodyRegion": "Brain"
+  },
+  {
+    "id": "brain_pd",
+    "title": "Brain Proton Density",
+    "targets": { "TR": 2000, "TE": 20, "FlipAngle": 90 },
+    "weights": { "TR": 0.03, "TE": 0.15, "FlipAngle": 0.05 },
+    "difficulty": "Medium",
+    "bodyRegion": "Brain"
+  }
+]
+
